@@ -278,16 +278,6 @@ print(Hub:IsAlive())
 Hub:UnloadAll()
 ```
 
-## Run the example
-
-Place `top_bar_hub.luau` and `example.lua` together in your executor's file directory.
-
-```lua
-assert(loadstring(readfile("example.lua")))()
-```
-
-The example controls are visual only; connect your own actions through callbacks.
-
 ## License
 
 [TopbarPlus license and credit terms](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
